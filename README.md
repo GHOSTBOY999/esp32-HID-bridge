@@ -11,5 +11,3 @@ Wired-to-Wireless Bridge: Connects standard USB keyboards and mice to iPhone, iP
 Dual-Port Architecture: Uses the native USB port (GPIO 19 / 20) for USB Host peripherals while keeping the UART port free for flashing and serial debugging.
 
 Custom Hardware Support: Configured specifically for ESP32-S3 N16R8 (16 MB Flash, 8 MB OPI PSRAM) using the Arduino framework and PlatformIO.
-
-Очень краткий вариант (в одну строку)
